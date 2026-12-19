@@ -13,3 +13,5 @@ toimumiskoht, programm ja korraldajate kontrollnimekiri.
 - [Ürituse info](docs/event.md)
 - [Programm](docs/program.md)
 - [Korralduse kontrollnimekiri](docs/checklist.md)
+
+Pakett on mõeldud depoo remonditöökoja mehaanikutele ja meistritele, kes osalevad hoolduspäeval.
