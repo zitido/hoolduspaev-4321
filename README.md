@@ -9,7 +9,7 @@ Bussidepoo remonditöökoja mehaanikud ja meistrid.
 Koondada ühte kohta töötoa „Liinibussi hoolduspäev” korraldusinfo:
 toimumiskoht, programm ja korraldajate kontrollnimekiri.
 
-**Osalejate piir:** 20
+**Osalejate piir:** 28
 
 ## Dokumendid
 - [Ürituse info](docs/event.md) – nimi, koht, osalejate piir, registreerimise olek ja saabumisjuhis
